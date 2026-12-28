@@ -5,8 +5,27 @@ body {
 }
 
 header {
-    background-color: #333;
-    color: #fff;
+    background-color: #e06767;
+    color: #00ff44;
     padding: 20px;
     text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+section {
+    background-color: #f4f4f4;
+    padding: 20px;
+    margin: 5px;
+}
+
+footer {
+    background-color: #e06767;
+    color: #00ff44;
+    padding: 10px;
+    display: flex;
+    justify-content: bottom;
+    align-items: bottom;
+    
 }
